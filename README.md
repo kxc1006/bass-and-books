@@ -29,6 +29,7 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 
 | 书名 · 卷次 | English title or gloss | Started · 开始阅读 | Finished · 完成阅读 |
 | :--- | :--- | :--- | :--- |
+| 内向者的社交法则 | Social Skills for Introverts | 2025 | 2025 |
 | 我以为这辈子完蛋了 | I Thought My Life Was Over | 2026-01-03 | 2026-01-28 |
 | POPEYE | POPEYE | 2026-01-08 | 2026-01-08 |
 | 音乐机械论 | A Mechanistic Theory of Music | 2026-01-13 | 2026-01-13 |
@@ -40,12 +41,12 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 | 龙的学校在山上 | The Dragon’s School Is on Top of the Mountain | 2026-05-12 | 2026-06-07 |
 | 普通的轻音部（1） | Girl Meets Rock! · Vol. 1 | 2026-06-29 | 2026-07-03 |
 | 普通的轻音部（2） | Girl Meets Rock! · Vol. 2 | 2026-07-03 | 2026-07-09 |
-| 普通輕音社（3） | Girl Meets Rock! · Vol. 3 | 2026-07-12 | 2026-07-20 |
 | 廣井菊理的狂飲日記（1） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 1 | 2026-07-09 | 2026-07-12 |
-| 廣井菊理的狂飲日記（2） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 2 | 2026-09-25 | 2026-10-09 |
-| 廣井菊理的狂飲日記（3） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 3 | 2026-10-09 | 2026-10-16 |
+| 普通輕音社（3） | Girl Meets Rock! · Vol. 3 | 2026-07-12 | 2026-07-20 |
 | 你好下北泽 | Hello, Shimokitazawa | 2026-07-22 | 2026-09-25 |
 | BASS MAGAZINE SPECIAL FEATURE SERIES やまもとひかる | Bass Magazine Special Feature Series: Hikaru Yamamoto | 2026-08-29 | 2026-08-29 |
+| 廣井菊理的狂飲日記（2） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 2 | 2026-09-25 | 2026-10-09 |
+| 廣井菊理的狂飲日記（3） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 3 | 2026-10-09 | 2026-10-16 |
 | 摇曳露营（1） | Laid-Back Camp · Vol. 1 | 2026-10-16 | 2026-10-21 |
 | 摇曳露营（2） | Laid-Back Camp · Vol. 2 | 2026-10-21 | 2026-10-22 |
 | 摇曳露营（3） | Laid-Back Camp · Vol. 3 | 2026-10-22 | 2026-10-22 |
@@ -63,7 +64,6 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 | 摇曳露营（15） | Laid-Back Camp · Vol. 15 | 2026-11-18 | 2026-11-22 |
 | 摇曳露营（16） | Laid-Back Camp · Vol. 16 | 2026-11-22 | 2026-11-25 |
 | Is this a Plum？ | Is This a Plum? | 2026-12-09 | 2026-12-09 |
-| 内向者的社交法则 | Social Skills for Introverts | 2025 | 2025 |
 
 Volumes are listed individually so each reading period is visible. English descriptions are reading aids, not necessarily published titles. Dates shown as — are unknown or not yet applicable.<br>
 各卷单独列出阅读日期。部分英文名为释义，不代表正式出版译名。— 表示日期未知或尚未完成。
