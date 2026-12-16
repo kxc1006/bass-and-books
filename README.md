@@ -63,7 +63,7 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 | 摇曳露营（15） | Laid-Back Camp · Vol. 15 | 2026-11-18 | 2026-11-22 |
 | 摇曳露营（16） | Laid-Back Camp · Vol. 16 | 2026-11-22 | 2026-11-25 |
 | Is this a Plum？ | Is This a Plum? | 2026-12-09 | 2026-12-09 |
-| 内向者的社交法则 | Social Skills for Introverts | — | — |
+| 内向者的社交法则 | Social Skills for Introverts | 2025 | 2025 |
 
 Volumes are listed individually so each reading period is visible. English descriptions are reading aids, not necessarily published titles. Dates shown as — are unknown or not yet applicable.<br>
 各卷单独列出阅读日期。部分英文名为释义，不代表正式出版译名。— 表示日期未知或尚未完成。
