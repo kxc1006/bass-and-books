@@ -22,7 +22,6 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 | 密室黄金时代的杀人事件 | Murder in the Golden Age of Locked Rooms |
 | 现代机器人学 | Modern Robotics |
 | 摇曳露营（17） | Laid-Back Camp · Vol. 17 |
-| 内向者的社交法则 | Social Skills for Introverts |
 | 轻音少女（1–90 话） | K-On! · Chapters 1–90 |
 
 <a id="finished"></a>
@@ -46,6 +45,7 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 | BASS MAGAZINE SPECIAL FEATURE SERIES やまもとひかる | Bass Magazine Special Feature Series: Hikaru Yamamoto |
 | 摇曳露营（1–16） | Laid-Back Camp · Vols. 1–16 |
 | Is this a Plum？ | Is This a Plum? |
+| 内向者的生存法则 | Survival Rules for Introverts |
 
 Volumes of the same series are grouped together. English descriptions are reading aids, not necessarily published titles.<br>
 同一系列合并列出，保留卷次。部分英文名为释义，不代表正式出版译名。
