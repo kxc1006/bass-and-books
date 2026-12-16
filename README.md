@@ -31,7 +31,7 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 | :--- | :--- | :--- | :--- |
 | 内向者的社交法则 | Social Skills for Introverts | 2025 | 2025 |
 | 我以为这辈子完蛋了 | I Thought My Life Was Over | 2026-01-03 | 2026-01-28 |
-| POPEYE | POPEYE | 2026-01-08 | 2026-01-08 |
+| POPEYE No. 931（2024年11月号）：BAND MUSIC やっぱりバンドっていいよね。 | POPEYE No. 931 — BAND MUSIC (November 2024) | 2026-01-08 | 2026-01-08 |
 | 音乐机械论 | A Mechanistic Theory of Music | 2026-01-13 | 2026-01-13 |
 | 卢克明的偷偷一笑 | Lu Keming’s Secret Smile | 2026-01-14 | 2026-01-14 |
 | 那时的RADWIMPS | RADWIMPS Back Then | 2026-01-15 | 2026-01-15 |
