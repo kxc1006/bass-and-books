@@ -9,45 +9,64 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 
 ## Currently reading · 在读
 
-| 书名 · 卷次 | English title or gloss |
-| :--- | :--- |
-| 坂本図書 | Sakamoto’s Library |
-| 音乐版权 | Music Copyright |
-| 强风吹拂 | Run with the Wind |
-| 败北女主太多了！（1） | Too Many Losing Heroines! · Vol. 1 |
-| 无印良品文具 | MUJI Stationery |
-| 图解机器学习和深度学习入门 | An Illustrated Introduction to Machine Learning and Deep Learning |
-| 澀谷系狂潮 | The Shibuya-kei Wave |
-| 彩虹六号（上册） | Rainbow Six · Part 1 |
-| 密室黄金时代的杀人事件 | Murder in the Golden Age of Locked Rooms |
-| 现代机器人学 | Modern Robotics |
-| 摇曳露营（17） | Laid-Back Camp · Vol. 17 |
+| 书名 · 卷次 | English title or gloss | Started · 开始阅读 | Finished · 完成阅读 |
+| :--- | :--- | :--- | :--- |
+| 坂本図書 | Sakamoto’s Library | 2026-01-14 | — |
+| 音乐版权 | Music Copyright | 2026-01-20 | — |
+| 强风吹拂 | Run with the Wind | 2026-02-03 | — |
+| 败北女主太多了！（1） | Too Many Losing Heroines! · Vol. 1 | 2026-02-09 | — |
+| 无印良品文具 | MUJI Stationery | 2026-02-13 | — |
+| 图解机器学习和深度学习入门 | An Illustrated Introduction to Machine Learning and Deep Learning | 2026-03-23 | — |
+| 澀谷系狂潮 | The Shibuya-kei Wave | 2026-05-11 | — |
+| 彩虹六号（上册） | Rainbow Six · Part 1 | 2026-06-07 | — |
+| 密室黄金时代的杀人事件 | Murder in the Golden Age of Locked Rooms | 2026-06-19 | — |
+| 现代机器人学 | Modern Robotics | 2026-08-19 | — |
+| 摇曳露营（17） | Laid-Back Camp · Vol. 17 | 2026-11-25 | — |
 
 <a id="finished"></a>
 
 ## Finished reading · 已读
 
-| 书名 · 卷次 | English title or gloss |
-| :--- | :--- |
-| 我以为这辈子完蛋了 | I Thought My Life Was Over |
-| POPEYE | POPEYE |
-| 音乐机械论 | A Mechanistic Theory of Music |
-| 卢克明的偷偷一笑 | Lu Keming’s Secret Smile |
-| 那时的RADWIMPS | RADWIMPS Back Then |
-| 夜幕下的多摩川 | The Tama River After Dark |
-| 入门乐手101 | Musicianship 101 |
-| BanG Dream! It's MyGO!!!!! 雨中祈晴（1） | BanG Dream! It's MyGO!!!!! · Wishing for Clear Skies in the Rain, Vol. 1 |
-| 龙的学校在山上 | The Dragon’s School Is on Top of the Mountain |
-| 普通的轻音部（1–2） · 普通輕音社（3） | Girl Meets Rock! · Vols. 1–3 |
-| 廣井菊理的狂飲日記（1–3） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vols. 1–3 |
-| 你好下北泽 | Hello, Shimokitazawa |
-| BASS MAGAZINE SPECIAL FEATURE SERIES やまもとひかる | Bass Magazine Special Feature Series: Hikaru Yamamoto |
-| 摇曳露营（1–16） | Laid-Back Camp · Vols. 1–16 |
-| Is this a Plum？ | Is This a Plum? |
-| 内向者的生存法则 | Survival Rules for Introverts |
+| 书名 · 卷次 | English title or gloss | Started · 开始阅读 | Finished · 完成阅读 |
+| :--- | :--- | :--- | :--- |
+| 我以为这辈子完蛋了 | I Thought My Life Was Over | 2026-01-03 | 2026-01-28 |
+| POPEYE | POPEYE | 2026-01-08 | 2026-01-08 |
+| 音乐机械论 | A Mechanistic Theory of Music | 2026-01-13 | 2026-01-13 |
+| 卢克明的偷偷一笑 | Lu Keming’s Secret Smile | 2026-01-14 | 2026-01-14 |
+| 那时的RADWIMPS | RADWIMPS Back Then | 2026-01-15 | 2026-01-15 |
+| 夜幕下的多摩川 | The Tama River After Dark | 2026-01-16 | 2026-01-21 |
+| 入门乐手101 | Musicianship 101 | 2026-02-03 | 2026-02-04 |
+| BanG Dream! It's MyGO!!!!! 雨中祈晴（1） | BanG Dream! It's MyGO!!!!! · Wishing for Clear Skies in the Rain, Vol. 1 | 2026-04-03 | 2026-06-07 |
+| 龙的学校在山上 | The Dragon’s School Is on Top of the Mountain | 2026-05-12 | 2026-06-07 |
+| 普通的轻音部（1） | Girl Meets Rock! · Vol. 1 | 2026-06-29 | 2026-07-03 |
+| 普通的轻音部（2） | Girl Meets Rock! · Vol. 2 | 2026-07-03 | 2026-07-09 |
+| 普通輕音社（3） | Girl Meets Rock! · Vol. 3 | 2026-07-12 | 2026-07-20 |
+| 廣井菊理的狂飲日記（1） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 1 | 2026-07-09 | 2026-07-12 |
+| 廣井菊理的狂飲日記（2） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 2 | 2026-09-25 | 2026-10-09 |
+| 廣井菊理的狂飲日記（3） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 3 | 2026-10-09 | 2026-10-16 |
+| 你好下北泽 | Hello, Shimokitazawa | 2026-07-22 | 2026-09-25 |
+| BASS MAGAZINE SPECIAL FEATURE SERIES やまもとひかる | Bass Magazine Special Feature Series: Hikaru Yamamoto | 2026-08-29 | 2026-08-29 |
+| 摇曳露营（1） | Laid-Back Camp · Vol. 1 | 2026-10-16 | 2026-10-21 |
+| 摇曳露营（2） | Laid-Back Camp · Vol. 2 | 2026-10-21 | 2026-10-22 |
+| 摇曳露营（3） | Laid-Back Camp · Vol. 3 | 2026-10-22 | 2026-10-22 |
+| 摇曳露营（4） | Laid-Back Camp · Vol. 4 | 2026-10-22 | 2026-10-23 |
+| 摇曳露营（5） | Laid-Back Camp · Vol. 5 | 2026-10-23 | 2026-10-31 |
+| 摇曳露营（6） | Laid-Back Camp · Vol. 6 | 2026-10-31 | 2026-11-03 |
+| 摇曳露营（7） | Laid-Back Camp · Vol. 7 | 2026-11-03 | 2026-11-05 |
+| 摇曳露营（8） | Laid-Back Camp · Vol. 8 | 2026-11-05 | 2026-11-06 |
+| 摇曳露营（9） | Laid-Back Camp · Vol. 9 | 2026-11-06 | 2026-11-07 |
+| 摇曳露营（10） | Laid-Back Camp · Vol. 10 | 2026-11-07 | 2026-11-10 |
+| 摇曳露营（11） | Laid-Back Camp · Vol. 11 | 2026-11-10 | 2026-11-11 |
+| 摇曳露营（12） | Laid-Back Camp · Vol. 12 | 2026-11-11 | 2026-11-12 |
+| 摇曳露营（13） | Laid-Back Camp · Vol. 13 | 2026-11-12 | 2026-11-13 |
+| 摇曳露营（14） | Laid-Back Camp · Vol. 14 | 2026-11-13 | 2026-11-18 |
+| 摇曳露营（15） | Laid-Back Camp · Vol. 15 | 2026-11-18 | 2026-11-22 |
+| 摇曳露营（16） | Laid-Back Camp · Vol. 16 | 2026-11-22 | 2026-11-25 |
+| Is this a Plum？ | Is This a Plum? | 2026-12-09 | 2026-12-09 |
+| 内向者的生存法则 | Survival Rules for Introverts | — | — |
 
-Volumes of the same series are grouped together. English descriptions are reading aids, not necessarily published titles.<br>
-同一系列合并列出，保留卷次。部分英文名为释义，不代表正式出版译名。
+Volumes are listed individually so each reading period is visible. English descriptions are reading aids, not necessarily published titles. Dates shown as — are unknown or not yet applicable.<br>
+各卷单独列出阅读日期。部分英文名为释义，不代表正式出版译名。— 表示日期未知或尚未完成。
 
 <a id="repertoire"></a>
 
