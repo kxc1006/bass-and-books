@@ -3,7 +3,7 @@
 What I’m reading, what I’ve finished, and what I can play from start to finish.<br>
 正在读的书，翻过的最后一页，以及能从头弹到尾的歌。
 
-[Currently reading · 在读](#reading) &nbsp; / &nbsp; [Finished reading · 已读](#finished) &nbsp; / &nbsp; [Bass repertoire · 会弹的歌](#repertoire) &nbsp; / &nbsp; [Method books · 已完成教材](#methods)
+[Currently reading · 在读](#reading) &nbsp; / &nbsp; [Finished reading · 已读](#finished) &nbsp; / &nbsp; [Bass repertoire · 会弹的歌](#repertoire) &nbsp; / &nbsp; [Bass methods · 已完成教材](#methods)
 
 <a id="reading"></a>
 
