@@ -12,7 +12,7 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 | Cover · 封面 | 书名 · 卷次 | English title or gloss | Started · 开始阅读 | Finished · 完成阅读 |
 | :---: | :--- | :--- | :--- | :--- |
 | <a href="https://shop.bookskubrick.jp/products/%E5%9D%82%E6%9C%AC%E5%9B%B3%E6%9B%B8"><img src="https://shop.bookskubrick.jp/cdn/shop/files/sakamototosyo.png?v=1698915521" alt="坂本図書" width="84"></a> | 坂本図書 | Sakamoto’s Library | 2026-01-14 | — |
-| <a href="https://book.douban.com/subject/35738544/"><img src="https://img3.doubanio.com/view/subject/s/public/s34096340.webp" alt="音乐版权" width="84"></a> | 音乐版权 | Music Copyright | 2026-01-20 | — |
+| [Cover source · 封面来源](https://book.douban.com/subject/35738544/) | 音乐版权 | Music Copyright | 2026-01-20 | — |
 | — | 强风吹拂 | Run with the Wind | 2026-02-03 | — |
 | <a href="https://www.sanmin.com.tw/product/index/014968054"><img src="https://cdnec.sanmin.com.tw/product_images/752/752254128.jpg" alt="败北女主太多了！（1）" width="84"></a> | 败北女主太多了！（1） | Too Many Losing Heroines! · Vol. 1 | 2026-02-09 | — |
 | — | 无印良品文具 | MUJI Stationery | 2026-02-13 | — |
@@ -29,10 +29,10 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 
 | Cover · 封面 | 书名 · 卷次 | English title or gloss | Started · 开始阅读 | Finished · 完成阅读 |
 | :---: | :--- | :--- | :--- | :--- |
-| <a href="https://book.douban.com/subject/36860711/"><img src="https://img9.doubanio.com/view/subject/s/public/s35355674.webp" alt="内向者的社交法则" width="84"></a> | 内向者的社交法则 | Social Skills for Introverts | 2025 | 2025 |
+| <a href="https://www.dedao.cn/ebook/detail?id=L5BbmPyQPrjybo2eO1GvAmNJnlYxV0R9a82w8XDBK9qZpgkRELd75z4Ma6oDRrqj"><img src="https://piccdn2.umiwi.com/uploader/image/cms_ebook/2024042410/1840315708773551172/042410.jpeg?x-oss-process=image/resize,m_fill,h_320,w_240" alt="内向者的社交法则" width="84"></a> | 内向者的社交法则 | Social Skills for Introverts | 2025 | 2025 |
 | <a href="https://www.sanmin.com.tw/product/index/014191337"><img src="https://cdnec.sanmin.com.tw/product_images/757/757490410.jpg" alt="我以为这辈子完蛋了" width="84"></a> | 我以为这辈子完蛋了 | I Thought My Life Was Over | 2026-01-03 | 2026-01-28 |
 | <a href="https://magazineworld.jp/popeye/popeye-931/"><img src="https://img.magazineworld.jp/2024/10/03153746/popeye931-00.jpg" alt="POPEYE No. 931（2024年11月号）：BAND MUSIC やっぱりバンドっていいよね。" width="84"></a> | POPEYE No. 931（2024年11月号）：BAND MUSIC やっぱりバンドっていいよね。 | POPEYE No. 931 — BAND MUSIC (November 2024) | 2026-01-08 | 2026-01-08 |
-| <a href="https://book.douban.com/subject/37512302/"><img src="https://img3.doubanio.com/view/subject/s/public/s35277652.webp" alt="音乐机械论" width="84"></a> | 音乐机械论 | A Mechanistic Theory of Music | 2026-01-13 | 2026-01-13 |
+| <a href="https://static.nfnews.com/content/202511/02/c11874611.html?enterColumnId=17214"><img src="https://media.nfnews.com/nfplus/ossfs/pic/xy/202511/02/0235afd4-1850-4643-bfea-0fed39b17ff7.jpg?x-oss-process=style/w640" alt="音乐机械论" width="84"></a> | 音乐机械论 | A Mechanistic Theory of Music | 2026-01-13 | 2026-01-13 |
 | <a href="https://xinwen.bjd.com.cn/content/s692d7fcbe4b076b01278893b.html"><img src="https://static.bjd.com.cn/dams-res/editing/image/202512/01/pf9af6ekrrpbs1ibpv34wtmm.jpg" alt="卢克明的偷偷一笑" width="84"></a> | 卢克明的偷偷一笑 | Lu Keming’s Secret Smile | 2026-01-14 | 2026-01-14 |
 | — | 那时的RADWIMPS | RADWIMPS Back Then | 2026-01-15 | 2026-01-15 |
 | <a href="https://neodb.social/book/6ernU6wZxl9QrZEdl8qQRM"><img src="https://neodb.social/m/book/2022/05/073a24ff46-5a4e-498c-bb51-c451c12244e4.jpg" alt="夜幕下的多摩川" width="84"></a> | 夜幕下的多摩川 | The Tama River After Dark | 2026-01-16 | 2026-01-21 |
@@ -44,7 +44,7 @@ What I’m reading, what I’ve finished, and what I can play from start to fini
 | <a href="https://www.sanmin.com.tw/product/index/013976956"><img src="https://cdnec.sanmin.com.tw/product_images/626/626023116.jpg" alt="廣井菊理的狂飲日記（1）" width="84"></a> | 廣井菊理的狂飲日記（1） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 1 | 2026-07-09 | 2026-07-12 |
 | <a href="https://www.books.com.tw/products/0011043884"><img src="https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/001/104/38/0011043884.jpg&amp;v=696efe2fk&amp;w=348&amp;h=348" alt="普通輕音社（3）" width="84"></a> | 普通輕音社（3） | Girl Meets Rock! · Vol. 3 | 2026-07-12 | 2026-07-20 |
 | <a href="https://www.bookfan.co/shop/p/ye6j4th88kbr7sr6ty7z44exgbsx95"><img src="https://images.squarespace-cdn.com/content/v1/692c60142644b948a829e48a/40bce0d6-4e28-4221-936b-86892fa18fee/29498113-1_u_5.webp?format=1500w" alt="你好下北泽" width="84"></a> | 你好下北泽 | Hello, Shimokitazawa | 2026-07-22 | 2026-09-25 |
-| <a href="https://www.rittor-music.co.jp/product/detail/3123218001/"><img src="https://img.ips.co.jp/rm/23/3123218001/3123218001-280x.jpg" alt="BASS MAGAZINE SPECIAL FEATURE SERIES やまもとひかる" width="84"></a> | BASS MAGAZINE SPECIAL FEATURE SERIES やまもとひかる | Bass Magazine Special Feature Series: Hikaru Yamamoto | 2026-08-29 | 2026-08-29 |
+| <a href="https://www.ikebe-gakki.com/Form/Product/ProductDetail.aspx?bid=ec&amp;pid=772572&amp;shop=0"><img src="https://www.ikebe-gakki.com/Contents/ProductImages/0/772572_LL.jpg" alt="BASS MAGAZINE SPECIAL FEATURE SERIES やまもとひかる" width="84"></a> | BASS MAGAZINE SPECIAL FEATURE SERIES やまもとひかる | Bass Magazine Special Feature Series: Hikaru Yamamoto | 2026-08-29 | 2026-08-29 |
 | <a href="https://www.books.com.tw/products/0011023590?loc=P_0001_098"><img src="https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/001/102/35/0011023590.jpg&amp;v=6848095ck&amp;w=348&amp;h=348" alt="廣井菊理的狂飲日記（2）" width="84"></a> | 廣井菊理的狂飲日記（2） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 2 | 2026-09-25 | 2026-10-09 |
 | <a href="https://www.books.com.tw/products/0011040072?loc=P_0006_001"><img src="https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/001/104/00/0011040072.jpg&amp;v=693a7356k&amp;w=348&amp;h=348" alt="廣井菊理的狂飲日記（3）" width="84"></a> | 廣井菊理的狂飲日記（3） | Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary · Vol. 3 | 2026-10-09 | 2026-10-16 |
 | — | 摇曳露营（1） | Laid-Back Camp · Vol. 1 | 2026-10-16 | 2026-10-21 |
